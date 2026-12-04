@@ -48,7 +48,7 @@
     "@vercel/fs-detectors": "workspace:*",
     "fs-extra": "10.0.0",
     "mime-types": "2.1.24",
-    "minimatch": "3.1.2",
+    "minimatch": "3.1.4",
     "npm-package-arg": "6.1.0",
     "pluralize": "7.0.0",
     "promisepipe": "3.0.0",
