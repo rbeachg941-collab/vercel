@@ -21,7 +21,7 @@
   ],
   "dependencies": {
     "smol-toml": "1.5.2",
-    "tar": "7.5.11"
+    "tar": "8.0.2"
   },
   "peerDependencies": {
     "@vercel/build-utils": "workspace:*"
