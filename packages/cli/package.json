@@ -218,7 +218,7 @@
     "load-json-file": "3.0.0",
     "memfs": "4.14.0",
     "mime-types": "2.1.24",
-    "minimatch": "3.1.2",
+    "minimatch": "3.1.4",
     "mock-fs": "5.5.0",
     "ms": "2.1.2",
     "nostics": "1.1.4",
@@ -251,7 +251,7 @@
     "vitest": "^4.1.10",
     "which": "3.0.0",
     "write-json-file": "2.2.0",
-    "ws": "8.18.0",
+    "ws": "8.23.0",
     "xdg-app-paths": "5.1.0",
     "yauzl-promise": "2.1.3"
   }
